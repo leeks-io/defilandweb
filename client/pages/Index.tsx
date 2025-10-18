@@ -37,9 +37,7 @@ export default function Index() {
           Fusion Starter
         </h1>
 
-        {loading && (
-          <p className="text-gray-600 text-center">Loading...</p>
-        )}
+        {loading && <p className="text-gray-600 text-center">Loading...</p>}
 
         {error && (
           <div className="bg-red-50 border border-red-200 rounded p-4 text-red-700 mb-4">
